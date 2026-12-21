@@ -21,6 +21,17 @@ This project provides a QR-code-based solution. Users can register vehicle and e
 - Web-based interface built using Flask.
 - Cloud deployment using Render.
 
+## 📸 Screenshots
+
+### Homepage
+![Homepage](media/screenshots/homepage.png)
+
+### Vehicle Registration
+![Vehicle Registration](media/screenshots/registration.png)
+
+### Emergency Details
+![Emergency Details](media/screenshots/emergency-details.jpeg)
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
