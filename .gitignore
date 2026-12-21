@@ -1,1 +1,24 @@
+# Firebase credentials
 firebase_key.json
+
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Personal database
+data.json
+
+# Generated QR codes
+static/qrcodes/
+qrcodes/
+
+# Local backup files
+backup_app.py
+backup_req.txt
+backup_templates/
